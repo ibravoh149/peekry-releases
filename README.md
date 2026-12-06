@@ -3,6 +3,10 @@
 Watch and answer your AI coding agents from your phone: Claude Code, Codex, Cursor and Antigravity, on macOS,
 Windows and Linux. This repository holds the downloads for the program that runs on your computer.
 
+[![Peekry demo: answering Claude Code from a phone (40 seconds)](https://img.youtube.com/vi/XZdQgrVd4tw/maxresdefault.jpg)](https://youtu.be/XZdQgrVd4tw)
+
+▶ [Watch the 40-second demo](https://youtu.be/XZdQgrVd4tw)
+
 ## Install
 
 macOS and Linux:
